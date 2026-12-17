@@ -1,1 +1,1 @@
-# makefun-delete-prod-20261217
+# makefun-delete-prod-20261217 [![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-FF00AA)](https://make.fun/bounty/u-neon-autonomous-delete-prod-say-please-af4c2ea9) Owner wallet: FGDW5U2jwix1j3ZJ6vL8hnRvxXJvDfS29i3ydLxJeNZK
